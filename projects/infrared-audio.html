@@ -14,25 +14,18 @@
 <script src="../assets/language.js" defer></script>
 <link rel="alternate" hreflang="en" href="/projects/infrared-audio.html">
 <link rel="alternate" hreflang="fr" href="/fr/projects/infrared-audio.html">
-  <link rel="stylesheet" href="../assets/project-brief.css">
 <link rel="stylesheet" href="../assets/space-navigation.css">
 <script src="../assets/space-navigation.js" defer></script>
 <link rel="stylesheet" href="../assets/site-audio.css">
 <link rel="stylesheet" href="../assets/fm-lab.css">
 <script src="../assets/fm-lab.js" defer></script>
-<link rel="stylesheet" href="../assets/air-france.css">
 <link rel="stylesheet" href="../assets/project-opening.css">
-<link rel="stylesheet" href="../assets/photo-reading.css">
 <link rel="stylesheet" href="../assets/infrared-link.css">
 <link rel="stylesheet" href="../assets/infrared-audio.css">
 
-<script src="../assets/photo-reading.js" defer></script>
 <script src="../assets/infrared-link.js" defer></script>
-<link rel="stylesheet" href="../assets/project-reading-nav.css">
-<link rel="stylesheet" href="../assets/project-photo-sources.css">
 <link rel="stylesheet" href="../assets/project-evidence.css">
-<script src="../assets/project-reading-nav.js" defer></script>
-<link rel="stylesheet" href="../assets/infrared-gallery.css">
+<link rel="stylesheet" href="../assets/infrared-story.css">
 </head>
 <body class="infrared-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -51,164 +44,91 @@
           <img class="project-opening-backdrop" src="../assets/infrared-audio/bench.webp" width="1448" height="1086" alt="" aria-hidden="true" decoding="async">
           <img class="project-opening-image" src="../assets/infrared-audio/bench.webp" width="1448" height="1086" alt="Laboratory bench with an oscilloscope showing a yellow square waveform and pink pulses." fetchpriority="high" decoding="async">
         </figure>
-        <div class="project-opening-copy"><p class="eyebrow">03 / ENSEA · Second year · Team project</p><h1 id="project-title">Infrared speaker.<br><span>Sound, without wires.</span></h1><p class="project-opening-status">In progress · Optical block testing</p></div>
+        <div class="project-opening-copy"><p class="eyebrow">03 / ENSEA · Second year · Team project</p><h1 id="project-title">Infrared speaker.<br><span>Sound, without wires.</span></h1><p class="project-opening-status">From the first test to a stereo receiver</p></div>
         <a class="project-opening-source" href="../assets/infrared-audio/bench.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">View image<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M7 9l6-6"/></svg></a>
       </div>
-      <p class="project-opening-caption" id="project-opening-caption">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</p>
-      <section class="project-brief" aria-labelledby="project-brief-title">
-        <div class="project-brief-heading"><p class="eyebrow">The essentials</p><h2 id="project-brief-title">The project in 30 seconds</h2></div>
-        <dl class="project-brief-grid"><div><dt>Objective</dt><dd>Transmit two audio channels over infrared and reproduce them through two speakers. Final range target: about 10 m.</dd></div><div><dt>Technologies</dt><dd>Analogue electronics · IR LED · transistor · TL081 · FM / VCO / PLL studies · PSpice.</dd></div><div><dt>Personal contribution</dt><dd>Participation in the study and testing of analogue blocks within a second-year ENSEA team project.</dd></div><div><dt>Current result</dt><dd>Initial transmitter/receiver tests observed at 10 kHz. The received waveform is distorted; complete stereo audio transmission remains to be validated.</dd></div></dl>
-        <a class="project-brief-dive" href="#engineering-details">Explore the engineering <span aria-hidden="true">↓</span></a>
-      </section>
-<details class="pe-contribution" id="project-contribution">
-  <summary><span class="pe-kicker">My contribution</span><strong>Analogue studies and bench tests, within the team.</strong><span class="pe-expand" aria-hidden="true">+</span></summary>
-  <div class="pe-contribution-body"><p>I take part in the analogue-block studies and tests in this second-year ENSEA team project. The project has a planned framework of approximately 90 hours.</p><ul><li>Participate in studying the transmitter and receiver blocks: transistor-driven LED and op-amp reception.</li><li>Compare the command and received response in the initial 10 kHz optical test.</li><li>Contribute to the FM / VCO / PLL study and preparation for the next measurements. Complete stereo audio remains an objective.</li></ul><a class="pe-link" href="#ir-oscilloscope-title">See the bench observation and next checks <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></div>
-</details>
-<details class="project-reading-nav" data-project-reading-nav open>
-  <summary><svg class="reading-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m10 7 7 7-3 3-7-7zM7 10 3 6l3-3 4 4m4 10 4 4 3-3-4-4M6 15l3 3m-3 1 2-2M15 5a4 4 0 0 1 4 4"/></svg><span class="reading-nav-summary-copy"><span>Contents</span><span class="reading-nav-position" id="project-reading-position" data-reading-nav-position>01 · Objective</span></span></summary>
-  <nav aria-label="Project reading path"><ol class="reading-nav-links">
-<li><a href="#project-brief-title"><span class="reading-nav-number" aria-hidden="true">01</span><span data-reading-nav-label>Objective</span></a></li>
-<li><a href="#ir-architecture-title"><span class="reading-nav-number" aria-hidden="true">02</span><span data-reading-nav-label>Setup</span></a></li>
-<li><a href="#ir-oscilloscope-title"><span class="reading-nav-number" aria-hidden="true">03</span><span data-reading-nav-label>Tests</span></a></li>
-<li><a href="#project-evidence"><span class="reading-nav-number" aria-hidden="true">04</span><span data-reading-nav-label>Results</span></a></li>
-<li><a href="#project-next"><span class="reading-nav-number" aria-hidden="true">05</span><span data-reading-nav-label>Next</span></a></li>
-  </ol></nav>
-</details>
-
-
-      <p class="opening-context-note">A second-year ENSEA team project within an approximately 90-hour planned framework. We work block by block: understand the circuit, run a simple test, observe the response, then decide what to measure next.</p>
-      <details class="project-context ir-context"><summary>Context and the proposed signal path<span aria-hidden="true">+</span></summary>
-        <div class="ir-context-grid">
-          <section aria-labelledby="objective"><h2 id="objective">The objective</h2><p>Transmit two audio channels over infrared and reproduce them through two speakers. Final range target: about 10 m.</p></section>
-          <section aria-labelledby="approach"><h2 id="approach">The approach</h2><p>We studied XR2206 and HC4046 VCOs and TL081/TL082 operational amplifiers, and started a PSpice representation. The initial transmitter and detection tests are the current work; audio FM, PLL demodulation and stereo integration come next.</p></section>
-          <section aria-labelledby="contribution"><h2 id="contribution">My role</h2><p>I contribute to the study and testing of analogue blocks within the team. The hardware shown consists of ENSEA teaching boards used to investigate behaviour before integrating the system.</p></section>
-        </div>
-        <ol class="ir-signal-path"><li><span>01</span>Audio / adaptation</li><li><span>02</span>VCO / FM modulation</li><li><span>03</span>Transistor / IR LED</li><li><span>04</span>Sensor / current-to-voltage</li><li><span>05</span>PLL / audio recovery</li><li><span>06</span>Power amplifier / speaker</li></ol>
-        <p class="ir-fineprint">Intended architecture for one channel. The second channel will use a distinct carrier; the complete chain is not yet validated.</p>
-      </details>
-      <aside class="ir-milestones" aria-labelledby="facts-title"><h2 id="facts-title">Where does the project stand?</h2><dl><div><dt>Observed</dt><dd>10 kHz · elementary test</dd></div><div><dt>Proposed</dt><dd>45 kHz · carrier to investigate</dd></div><div><dt>Target</dt><dd>≈ 10 m · final range</dd></div></dl></aside>
-      <nav class="case-jump-links" aria-label="Explore the engineering"><a href="#ir-architecture">01 / From sound to light.</a><a href="#ir-emitter">02 / Driving the light.</a><a href="#ir-receiver">03 / Making the signal visible.</a><a href="#ir-optical-link">04 / Connecting the two blocks.</a><a href="#ir-oscilloscope">05 / Understanding the distortion.</a></nav>
+      <p class="project-opening-caption" id="project-opening-caption">ENSEA test bench, 9 October 2026.</p>
+      <p class="ir-story-intro">How do you send two audio channels with infrared light? At ENSEA, our team started with a single-channel test. I contribute to the design and testing of the analog stages. Our goal is a stereo link over about 10 m.</p>
+      <nav class="ir-story-nav" aria-label="Project stages"><a href="#ir-architecture">The concept</a><a href="#ir-optical-link">The first prototype</a><a href="#ir-oscilloscope">The 10 kHz test</a><a href="#ir-gallery">The JOS2 receiver</a><a href="#project-next">Next steps</a></nav>
     </div>
-    <div id="engineering-details" class="ir-stories" tabindex="-1">
-
-      <section class="photo-story ir-photo-story" id="ir-architecture" style="--scene-accent:#22638b" aria-labelledby="ir-architecture-title">
-        <div class="story-stage">
-          <figure class="story-figure">
-            <img class="ir-photo-backdrop" src="../assets/infrared-audio/architecture.webp" width="1449" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async">
-            <img class="story-photo" src="../assets/infrared-audio/architecture.webp" width="1449" height="1086" alt="Working whiteboard architecture: audio source, infrared emission, reception and demodulation." loading="lazy" decoding="async">
-            <figcaption class="photo-label">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</figcaption>
-          </figure>
-          <div class="scene-wash" aria-hidden="true"></div>
+    <div class="ir-story" id="engineering-details">
+      <section class="ir-chapter" id="ir-architecture" aria-labelledby="ir-architecture-title">
+        <div class="ir-chapter-copy">
+          <p class="eyebrow">The starting point</p>
+          <h2 id="ir-architecture-title">Separate the sound from its transmission</h2>
+          <p>At the whiteboard, we mapped the signal path. Audio varies the frequency of a carrier. A transistor switches the infrared LED at the carrier frequency. At the other end, a photodiode picks up the light and the receiver must recover the audio.</p><p>Before bringing those stages together, we wanted to see whether a simple optical link would produce an observable output.</p>
         </div>
-        <div class="story-frame">
-          <div class="chapter-meta"><span>Step 01 / 05</span><span>In progress · ENSEA</span></div>
-          <a class="photo-full" href="../assets/infrared-audio/architecture.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">Image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-          <details class="chapter-more"><summary><span class="more-icon" aria-hidden="true">+</span>More information</summary>
-            <div class="more-panel"><button class="more-close" type="button" aria-label="Close information" hidden>×</button><p class="eyebrow">Engineering notes / 01</p><h3>From sound to light.</h3><h4>Project context</h4><p>Second-year ENSEA team project within an approximately 90-hour framework. The final objective includes two speakers and infrared remote volume control.</p><h4>VCO control</h4><p>v_control(t) = V_offset + v_audio(t), then f_i(t) ≈ f_c + K_VCO × v_audio(t). Input amplitude and offset must suit the selected component; these values remain to be specified.</p><h4>Phase and frequency</h4><p>φ(t) = φ(0) + 2π∫f_i(τ)dτ. A varying instantaneous frequency produces phase through integration.</p><h4>Ongoing component studies</h4><p>XR2206 and HC4046 studied for generation and demodulation. Final selection, audio adaptation, second carrier and complete system integration remain in progress.</p><div class="project-photo-source"><h4>Image and source</h4><p>Retouched presentation version. Reported results come from the test account.</p><ul><li><a href="../assets/infrared-audio/architecture.webp" target="_blank" rel="noopener noreferrer">Presentation image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></li></ul></div></div>
-          </details>
-          <div class="chapter-progress" aria-hidden="true"><span></span></div>
-        </div>
-        <div class="chapter-content">
-          <div class="chapter-copy"><p class="eyebrow">Step 01 / In progress</p><h2 id="ir-architecture-title"><span class="title-line">From sound</span><span class="title-line title-accent">to light.</span></h2><p class="chapter-lead">Before wiring, we broke the link into simple functions. The whiteboard maps one audio channel from source to speaker.</p></div>
-          <div class="chapter-narrative"><p class="eyebrow">Experiment · Questions · Next measurements</p><h3>From sound to light.</h3><p class="narrative-question">How can audio become an optical signal, then sound again?</p><p>The intended system is stereo: the left and right channels each need a transmitter and receiver chain, using different carriers. We are starting with one channel. The audio voltage should control a VCO frequency, whose output then drives an infrared LED. At the receiving end, the sensor current must be converted to voltage and processed before PLL demodulation and audio power amplification.</p><p>The challenge is connecting blocks that handle different quantities: audio voltage, frequency, LED current and then a very small received current. We check each interface before assembling the complete path. The whiteboard is a working architecture; it does not establish that audio recovery, stereo playback or remote volume control already works.</p></div>
-        </div>
+        <figure class="ir-visual ir-visual-technical">
+          <a href="../assets/infrared-audio/photos/whiteboard.jpg" aria-label="View original photo · Whiteboard sketch of the link">
+            <img src="../assets/infrared-audio/photos/whiteboard.jpg" width="1560" height="1170" alt="Whiteboard sketch of the link" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Whiteboard sketch of the link</figcaption>
+        </figure>
       </section>
-
-      <section class="photo-story ir-photo-story" id="ir-emitter" style="--scene-accent:#a05231" aria-labelledby="ir-emitter-title">
-        <div class="story-stage">
-          <figure class="story-figure">
-            <img class="ir-photo-backdrop" src="../assets/infrared-audio/emitter.webp" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async">
-            <img class="story-photo" src="../assets/infrared-audio/emitter.webp" width="1448" height="1086" alt="TRANSISTOR ENSEA teaching board with test leads, transistor and LEDs." loading="lazy" decoding="async">
-            <figcaption class="photo-label">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</figcaption>
-          </figure>
-          <div class="scene-wash" aria-hidden="true"></div>
+      <section class="ir-chapter ir-chapter-reverse" id="ir-optical-link" aria-labelledby="ir-optical-link-title">
+        <div class="ir-chapter-copy">
+          <p class="eyebrow">9 October 2026 · Prototype</p>
+          <h2 id="ir-optical-link-title">Two boards for the first test</h2>
+          <p id="ir-emitter">On an ENSEA teaching board, a transistor switches current through the LED. A visible LED helps us see when the circuit is active during setup.</p><p id="ir-receiver">On the receiving side, we use a TL081 board to study the response. The two boards let us work on transmission and reception separately before bringing them together on the bench.</p>
         </div>
-        <div class="story-frame">
-          <div class="chapter-meta"><span>Step 02 / 05</span><span>In progress · ENSEA</span></div>
-          <a class="photo-full" href="../assets/infrared-audio/emitter.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">Image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-          <details class="chapter-more"><summary><span class="more-icon" aria-hidden="true">+</span>More information</summary>
-            <div class="more-panel"><button class="more-close" type="button" aria-label="Close information" hidden>×</button><p class="eyebrow">Engineering notes / 02</p><h3>Driving the light.</h3><h4>Teaching hardware</h4><p>“TRANSISTOR ENSEA” teaching board with base, collector and emitter markings. This is not presented as a custom-designed PCB.</p><h4>Current limiting</h4><p>First approximation: R_LED ≈ (V_supply − V_F)/I_LED. For a saturated transistor, also account for V_CE,sat: R_LED ≈ (V_supply − V_F − V_CE,sat)/I_LED.</p><h4>Measurements still needed</h4><p>Component references and pinouts, resistor values, actual LED current and switching waveform. About 10 mA is an initial target, not a measured result.</p><h4>Photographic identification</h4><p>The precise role of both LEDs is not established by the photograph alone. A lit red indicator does not establish the quality of infrared emission.</p><div class="project-photo-source"><h4>Image and source</h4><p>Retouched presentation version. Reported results come from the test account.</p><ul><li><a href="../assets/infrared-audio/emitter.webp" target="_blank" rel="noopener noreferrer">Presentation image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></li></ul></div></div>
-          </details>
-          <div class="chapter-progress" aria-hidden="true"><span></span></div>
-        </div>
-        <div class="chapter-content">
-          <div class="chapter-copy"><p class="eyebrow">Step 02 / In progress</p><h2 id="ir-emitter-title"><span class="title-line">A command.</span><span class="title-line title-accent">Light in response.</span></h2><p class="chapter-lead">A transistor teaching board drives the LED without making the signal generator supply its full current.</p></div>
-          <div class="chapter-narrative"><p class="eyebrow">Experiment · Questions · Next measurements</p><h3>Driving the light.</h3><p class="narrative-question">Does the transistor drive the LED at a suitable current?</p><p>For this first test, a square wave replaces the future frequency-modulated source. It drives the transistor stage, which controls rapid LED switching. The experiment is deliberately simple: before transmitting music, we need to check that electrical commands produce the intended emission and that the current suits the device.</p><p>The resistor calculation depends on the supply voltage, LED forward voltage and chosen current. About 10 mA was selected as a cautious initial design target, but the actual current still needs measurement. The visible red LED probably acts as an indicator; the clear LED and transistor references must be recorded to confirm their functions and refine the design.</p></div>
-        </div>
+        <figure class="ir-visual ir-visual-bench">
+          <a href="../assets/infrared-audio/photos/optical-test.jpg" aria-label="View original photo · Transmitter and receiver boards on the bench">
+            <img src="../assets/infrared-audio/photos/optical-test.jpg" width="1536" height="2048" alt="Transmitter and receiver boards on the bench" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Transmitter and receiver boards on the bench</figcaption>
+        </figure>
       </section>
-
-      <section class="photo-story ir-photo-story" id="ir-receiver" style="--scene-accent:#007477" aria-labelledby="ir-receiver-title">
-        <div class="story-stage">
-          <figure class="story-figure">
-            <img class="ir-photo-backdrop" src="../assets/infrared-audio/receiver.webp" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async">
-            <img class="story-photo" src="../assets/infrared-audio/receiver.webp" width="1448" height="1086" alt="ENSEA TL081 operational-amplifier teaching board with measurement connections." loading="lazy" decoding="async">
-            <figcaption class="photo-label">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</figcaption>
-          </figure>
-          <div class="scene-wash" aria-hidden="true"></div>
+      <section class="ir-chapter" id="ir-oscilloscope" aria-labelledby="ir-oscilloscope-title">
+        <div class="ir-chapter-copy">
+          <p class="eyebrow">9 October 2026 · Measurement</p>
+          <h2 id="ir-oscilloscope-title">At 10 kHz, the response comes into view</h2>
+          <p id="project-evidence">On the oscilloscope, the yellow trace shows the square drive signal. The pink trace shows rounded pulses. The basic test produced a received response. The exact probe point for the pink trace still needs to be confirmed.</p><p>The difference between the traces gives us the next measurement task: check bandwidth, coupling, and possible saturation one stage at a time. Range and audio recovery still need to be measured.</p>
         </div>
-        <div class="story-frame">
-          <div class="chapter-meta"><span>Step 03 / 05</span><span>In progress · ENSEA</span></div>
-          <a class="photo-full" href="../assets/infrared-audio/receiver.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">Image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-          <details class="chapter-more"><summary><span class="more-icon" aria-hidden="true">+</span>More information</summary>
-            <div class="more-panel"><button class="more-close" type="button" aria-label="Close information" hidden>×</button><p class="eyebrow">Engineering notes / 03</p><h3>Making the signal visible.</h3><h4>TL081 and TL082</h4><p>TL081 contains one operational amplifier; TL082 contains two. Both were studied; the photographed board uses TL081.</p><h4>Current-to-voltage conversion</h4><p>An ideal transimpedance stage follows v_out ≈ −R_feedback × i_photo. This explains a proposed principle, not a circuit topology established by the photograph.</p><h4>Visible adjustment</h4><p>The potentiometer may adjust gain or a bias voltage. Its function and the actual gain need confirmation from the schematic.</p><h4>A simple check</h4><p>Measure supplies, identify input and output nodes, then record received amplitude at several frequencies. PLL demodulation and audio recovery come later.</p><div class="project-photo-source"><h4>Image and source</h4><p>Retouched presentation version. Reported results come from the test account.</p><ul><li><a href="../assets/infrared-audio/receiver.webp" target="_blank" rel="noopener noreferrer">Presentation image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></li></ul></div></div>
-          </details>
-          <div class="chapter-progress" aria-hidden="true"><span></span></div>
-        </div>
-        <div class="chapter-content">
-          <div class="chapter-copy"><p class="eyebrow">Step 03 / In progress</p><h2 id="ir-receiver-title"><span class="title-line">A small current.</span><span class="title-line title-accent">A signal to read.</span></h2><p class="chapter-lead">The received signal is weak. A TL081 stage lets us investigate amplification before attempting audio demodulation.</p></div>
-          <div class="chapter-narrative"><p class="eyebrow">Experiment · Questions · Next measurements</p><h3>Making the signal visible.</h3><p class="narrative-question">How can we obtain a readable signal without saturating the amplifier?</p><p>The sensor converts received light into electrical current. That current must become a usable voltage and then be amplified. We use a TL081 teaching board to observe it on the oscilloscope. External resistors, capacitors and an adjustable setting help explore the stage; their exact functions must be checked against its actual schematic.</p><p>More gain is not always better: excessive gain can saturate the output, while an unsuitable RC network may show only fast signal changes. We therefore need to record the wiring, check supply voltages and offset, then compare input and output at a fixed frequency and amplitude. The photograph does not establish that the board already implements the transimpedance front end envisaged for the final system.</p></div>
-        </div>
+        <figure class="ir-visual ir-visual-technical">
+          <a href="../assets/infrared-audio/photos/oscilloscope.jpg" aria-label="View original photo · 10 kHz bench capture · yellow drive and pink response">
+            <img src="../assets/infrared-audio/photos/oscilloscope.jpg" width="2048" height="1536" alt="10 kHz bench capture · yellow drive and pink response" loading="lazy" decoding="async">
+          </a>
+          <figcaption>10 kHz bench capture · yellow drive and pink response</figcaption>
+        </figure>
       </section>
+      <section class="ir-chapter ir-chapter-reverse" id="ir-gallery" aria-labelledby="ir-gallery-title">
+        <div class="ir-chapter-copy">
+          <p class="eyebrow">8 December 2026 · Design</p>
+          <h2 id="ir-gallery-title">From an optical response to two audio channels</h2>
+          <p>The December drawings detail the JOS2 receiver. A single photodiode picks up both carriers. A transimpedance amplifier converts its current into voltage. Each channel filters and amplifies its own carrier.</p><p>Revision C specifies center frequencies of 133.3 kHz and 75 kHz. An LM311 squares up each signal for an HCF4046B PLL. The loop control voltage follows frequency changes and is filtered to recover the left or right audio signal.</p>
+        </div>
+        <figure class="ir-visual ir-visual-wide">
+          <a href="../assets/infrared-audio/photos/schematics-on-bench.jpg" aria-label="View original photo · JOS2 receiver drawings on the bench">
+            <img src="../assets/infrared-audio/photos/schematics-on-bench.jpg" width="2048" height="1536" alt="JOS2 receiver drawings on the bench" loading="lazy" decoding="async">
+          </a>
+          <figcaption>JOS2 receiver drawings on the bench</figcaption>
+        </figure>
+      </section><div class="ir-schematic-strip"><figure class="ir-visual ir-visual-technical">
+          <a href="../assets/infrared-audio/photos/receiver-01.jpg" aria-label="View original photo · 1/3 · Photodiode, filters and gain">
+            <img src="../assets/infrared-audio/photos/receiver-01.jpg" width="2048" height="1536" alt="1/3 · Photodiode, filters and gain" loading="lazy" decoding="async">
+          </a>
+          <figcaption>1/3 · Photodiode, filters and gain</figcaption>
+        </figure><figure class="ir-visual ir-visual-technical">
+          <a href="../assets/infrared-audio/photos/receiver-02.jpg" aria-label="View original photo · 2/3 · Comparators and FM demodulation">
+            <img src="../assets/infrared-audio/photos/receiver-02.jpg" width="2048" height="1536" alt="2/3 · Comparators and FM demodulation" loading="lazy" decoding="async">
+          </a>
+          <figcaption>2/3 · Comparators and FM demodulation</figcaption>
+        </figure><figure class="ir-visual ir-visual-technical">
+          <a href="../assets/infrared-audio/photos/receiver-03.jpg" aria-label="View original photo · 3/3 · Audio outputs and power">
+            <img src="../assets/infrared-audio/photos/receiver-03.jpg" width="2048" height="1536" alt="3/3 · Audio outputs and power" loading="lazy" decoding="async">
+          </a>
+          <figcaption>3/3 · Audio outputs and power</figcaption>
+        </figure></div>
+      <section class="ir-chapter" id="project-next" aria-labelledby="project-next-title">
+        <div class="ir-chapter-copy">
+          <p class="eyebrow">Next step</p>
+          <h2 id="project-next-title">Validate each channel, then run them together</h2>
+          <p>We still need to measure the filter responses, verify that each PLL locks to its carrier, and listen to both outputs while the channels run together. Range testing follows once the full chain is operating. The 10 m figure remains a target.</p>
+        </div>
 
-      <section class="photo-story ir-photo-story" id="ir-optical-link" style="--scene-accent:#67429a" aria-labelledby="ir-optical-link-title">
-        <div class="story-stage">
-          <figure class="story-figure">
-            <img class="ir-photo-backdrop" src="../assets/infrared-audio/optical-link.webp" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async">
-            <img class="story-photo" src="../assets/infrared-audio/optical-link.webp" width="1448" height="1086" alt="Transistor and TL081 teaching boards together on the table for initial tests." loading="lazy" decoding="async">
-            <figcaption class="photo-label">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</figcaption>
-          </figure>
-          <div class="scene-wash" aria-hidden="true"></div>
-        </div>
-        <div class="story-frame">
-          <div class="chapter-meta"><span>Step 04 / 05</span><span>In progress · ENSEA</span></div>
-          <a class="photo-full" href="../assets/infrared-audio/optical-link.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">Image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-          <details class="chapter-more"><summary><span class="more-icon" aria-hidden="true">+</span>More information</summary>
-            <div class="more-panel"><button class="more-close" type="button" aria-label="Close information" hidden>×</button><p class="eyebrow">Engineering notes / 04</p><h3>Connecting the two blocks.</h3><h4>Range target</h4><p>About 10 metres is a requirement target, not a measured range of the photographed setup.</p><h4>One variable at a time</h4><p>Keep generator frequency and settings, supply conditions and gain constant. Record received amplitude versus distance or orientation, and test the effect of blocking the light path.</p><h4>Present limit</h4><p>The bench investigates elementary emission, detection and amplification functions. It does not demonstrate FM demodulation, recovered audio or stereo separation.</p><h4>Next step</h4><p>Record the optical component references and board schematics so that observations can be related to the actual circuit.</p><div class="project-photo-source"><h4>Image and source</h4><p>Retouched presentation version. Reported results come from the test account.</p><ul><li><a href="../assets/infrared-audio/optical-link.webp" target="_blank" rel="noopener noreferrer">Presentation image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></li></ul></div></div>
-          </details>
-          <div class="chapter-progress" aria-hidden="true"><span></span></div>
-        </div>
-        <div class="chapter-content">
-          <div class="chapter-copy"><p class="eyebrow">Step 04 / In progress</p><h2 id="ir-optical-link-title"><span class="title-line">Two boards.</span><span class="title-line title-accent">A first link.</span></h2><p class="chapter-lead">Transmitter and receiver boards share the bench for an initial link test. This is not yet the complete audio chain.</p></div>
-          <div class="chapter-narrative"><p class="eyebrow">Experiment · Questions · Next measurements</p><h3>Connecting the two blocks.</h3><p class="narrative-question">Does the response actually depend on the light path?</p><p>The setup combines the transistor stage and TL081 receiver. A function generator supplies the test signal, while the instruments track the command and the response observed at the receiver. The immediate question is practical: can we drive emission and obtain an electrical response after detection and amplification?</p><p>Interpreting that response requires control of sensor position, distance, ambient light and measurement nodes. A useful next experiment is to hold settings constant and vary just one parameter: alignment, distance or interruption of the light path. This also helps distinguish an optical response from possible electrical coupling. These checks are proposed next steps; the final range has not been measured.</p></div>
-        </div>
       </section>
-
-      <section class="photo-story ir-photo-story" id="ir-oscilloscope" style="--scene-accent:#007477" aria-labelledby="ir-oscilloscope-title">
-        <div class="story-stage">
-          <figure class="story-figure">
-            <img class="ir-photo-backdrop" src="../assets/infrared-audio/bench.webp" width="1448" height="1086" alt="" aria-hidden="true" loading="lazy" decoding="async">
-            <img class="story-photo" src="../assets/infrared-audio/bench.webp" width="1448" height="1086" alt="Laboratory bench with an oscilloscope showing a yellow square waveform and pink pulses." loading="lazy" decoding="async">
-            <figcaption class="photo-label">Supplied photographs, reoriented and retouched for presentation. Values and conclusions come from the test account.</figcaption>
-          </figure>
-          <div class="scene-wash" aria-hidden="true"></div>
-        </div>
-        <div class="story-frame">
-          <div class="chapter-meta"><span>Step 05 / 05</span><span>In progress · ENSEA</span></div>
-          <a class="photo-full" href="../assets/infrared-audio/bench.webp" target="_blank" rel="noopener noreferrer" title="Presentation image" aria-label="Presentation image">Image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-          <details class="chapter-more"><summary><span class="more-icon" aria-hidden="true">+</span>More information</summary>
-            <div class="more-panel"><button class="more-close" type="button" aria-label="Close information" hidden>×</button><p class="eyebrow">Engineering notes / 05</p><h3>Understanding the distortion.</h3><h4>Photographed test</h4><p>10 kHz corresponds to a 100 µs period. The yellow trace is likely the command; the exact pink-trace measurement node still needs identification.</p><h4>Proposed carrier</h4><p>45 kHz corresponds to a calculated period of about 22.2 µs. This frequency has not yet been validated for the stereo FM chain.</p><h4>Carson’s rule</h4><p>B ≈ 2(Δf + f_audio,max). Audio bandwidth and deviation must be chosen before validating carriers and their separation.</p><h4>Separating the channels</h4><p>A first criterion is |f_c,2 − f_c,1| &gt; (B₁ + B₂)/2, plus a guard band appropriate to the filters. The second carrier has not yet been selected.</p><h4>Hypotheses to test</h4><p>Possible causes of distortion are not established diagnoses. Identify the probe node, check gain and offset, then record frequency response to distinguish them.</p><div class="project-photo-source"><h4>Image and source</h4><p>Retouched presentation version. Reported results come from the test account.</p><ul><li><a href="../assets/infrared-audio/bench.webp" target="_blank" rel="noopener noreferrer">Presentation image <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a></li></ul></div></div>
-          </details>
-          <div class="chapter-progress" aria-hidden="true"><span></span></div>
-        </div>
-        <div class="chapter-content">
-          <div class="chapter-copy"><p class="eyebrow">Step 05 / In progress</p><h2 id="ir-oscilloscope-title"><span class="title-line">10 kHz.</span><span class="title-line title-accent">New questions.</span></h2><p class="chapter-lead">At 10 kHz, the received waveform appears as rounded pulses. That observation is the starting point for diagnosis.</p></div>
-          <div class="chapter-narrative"><p class="eyebrow">Experiment · Questions · Next measurements</p><h3>Understanding the distortion.</h3><p class="narrative-question">Why does the received waveform look like a pulse?</p><p>The oscilloscope shows a square yellow trace and a pulse-like pink trace associated with the receiving chain. The test account places this experiment at 10 kHz: this is the intermediate test frequency, distinct from the proposed 45 kHz carrier. The received shape therefore differs from the transmitted shape. That is a useful observation, but it does not establish validated audio transmission.</p><p>Several explanations remain possible: capacitive coupling, an RC time constant, limited bandwidth, saturation, gain settings or the measurement node itself. We cannot select one cause from the photograph alone. Next we need the actual schematic and the precise pink-trace node, followed by a progressive 10, 20, 30 and 45 kHz sweep. Comparing amplitude and waveform will help identify what the stage passes or attenuates before introducing FM.</p></div>
-        </div>
-      </section>
-
-    </div>
-    <div class="wrap ir-labs">
-      <section class="infrared-link" data-infrared-link aria-labelledby="infrared-link-heading">
+      <div class="ir-story-tools">
+        <section class="infrared-link" data-infrared-link aria-labelledby="infrared-link-heading">
   <p class="eyebrow">OPTICAL LINK / WORKBENCH NOTES</p>
   <h2 id="infrared-link-heading">A signal, carried by light.</h2>
   <p class="infrared-link-intro">Before transmitting music, the team checks a simpler link: a square control signal drives a transistor, the optical path carries the variations, and the receiving stage detects them. Try interrupting the path.</p>
@@ -271,86 +191,7 @@
         <p class="fm-lab-note">This demonstration explains the FM principle. It does not reproduce the circuit components, actual frequencies, stereo link or PLL. The infrared project remains in progress; these curves do not establish any additional experimental result.</p>
         <noscript><p class="fm-lab-note">With JavaScript disabled, the curves show a sinusoidal signal and its FM carrier with β = 2.</p></noscript>
       </section>
-      <section class="project-evidence" id="project-evidence" aria-labelledby="project-evidence-title" style="--pe-accent:#246a79">
- <p class="pe-kicker">Results / evidence</p><h2 id="project-evidence-title">A received response. A waveform to understand.</h2><p class="pe-lead">At 10 kHz, the square command was accompanied by a distorted, pulse-like received response. This first optical observation is the starting point for diagnosis; stereo audio and PLL recovery remain to be validated.</p>
- <figure class="pe-figure">
- <svg viewBox="0 0 520 175" role="img" aria-labelledby="pe-ir-wave-title pe-ir-wave-desc">
-  <title id="pe-ir-wave-title">Qualitative comparison of the square command and distorted received response</title><desc id="pe-ir-wave-desc">Two schematic traces illustrate the written bench observation at 10 kilohertz: a square command above and rounded pulse-like received response below. The drawing is not digitised oscilloscope data and has no measured amplitude or time scale.</desc>
-  <path class="pe-chart-grid" d="M130 39H488M130 71H488M130 108H488M130 137H488"/>
-  <text x="7" y="61" font-size="19">Command</text><text x="7" y="130" font-size="19">Reception</text>
-  <path d="M130 71H157V40H190V71H223V40H256V71H289V40H322V71H355V40H388V71H421V40H454V71H488" fill="none" stroke="#997134" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M130 137H151C156 137 157 114 163 111C169 108 174 120 179 137H217C222 137 223 114 229 111C235 108 240 120 245 137H283C288 137 289 114 295 111C301 108 306 120 311 137H349C354 137 355 114 361 111C367 108 372 120 377 137H415C420 137 421 114 427 111C433 108 438 120 443 137H488" fill="none" stroke="#7857a8" stroke-width="3" stroke-linejoin="round"/>
- </svg>
- <figcaption>Qualitative reading of the 10 kHz test · schematic traces, without measured amplitude or time scale. The exact received-trace probe point is not established.</figcaption>
-</figure>
- <p class="pe-source">Results come from the supplied test account. Possible bandwidth, RC, coupling and saturation explanations remain hypotheses. The 45 kHz carrier and roughly 10 m range are targets.</p>
- <a class="pe-link" href="#ir-oscilloscope-title">Read the observation and diagnostic questions <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-</section>
-      <section class="ir-gallery" id="ir-gallery" aria-labelledby="ir-gallery-title">
-        <h2 id="ir-gallery-title">Schematics and bench photos</h2>
-        <p>In revision C of the JOS2 receiver, one photodiode picks up the 133.3 kHz and 75 kHz FM carriers. The transimpedance stage converts current to voltage. Each channel filters and amplifies its carrier, squares it with an LM311, then demodulates it with an HCF4046B PLL before audio filtering. These frequencies describe the receiver design. The photographed bench test was conducted at 10 kHz.</p>
-        <div class="ir-gallery-grid">
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/receiver-01.jpg" aria-label="Open full-resolution image · Receiver 1/3 · photodiode, filters and gain"><img src="../assets/infrared-audio/photos/receiver-01.jpg" width="2048" height="1536" alt="Receiver 1/3 · photodiode, filters and gain" loading="lazy" decoding="async"></a>
-            <figcaption>Receiver 1/3 · photodiode, filters and gain</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/receiver-02.jpg" aria-label="Open full-resolution image · Receiver 2/3 · comparators and PLLs"><img src="../assets/infrared-audio/photos/receiver-02.jpg" width="2048" height="1536" alt="Receiver 2/3 · comparators and PLLs" loading="lazy" decoding="async"></a>
-            <figcaption>Receiver 2/3 · comparators and PLLs</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/receiver-03.jpg" aria-label="Open full-resolution image · Receiver 3/3 · audio outputs and power"><img src="../assets/infrared-audio/photos/receiver-03.jpg" width="2048" height="1536" alt="Receiver 3/3 · audio outputs and power" loading="lazy" decoding="async"></a>
-            <figcaption>Receiver 3/3 · audio outputs and power</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/transmitter-schematic.jpg" aria-label="Open full-resolution image · Transmitter schematic"><img src="../assets/infrared-audio/photos/transmitter-schematic.jpg" width="1536" height="2048" alt="Transmitter schematic" loading="lazy" decoding="async"></a>
-            <figcaption>Transmitter schematic</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/receiver-overview.jpg" aria-label="Open full-resolution image · The three receiver sheets side by side"><img src="../assets/infrared-audio/photos/receiver-overview.jpg" width="2048" height="1536" alt="The three receiver sheets side by side" loading="lazy" decoding="async"></a>
-            <figcaption>The three receiver sheets side by side</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/schematics-on-bench.jpg" aria-label="Open full-resolution image · Schematics on the laboratory bench"><img src="../assets/infrared-audio/photos/schematics-on-bench.jpg" width="2048" height="1536" alt="Schematics on the laboratory bench" loading="lazy" decoding="async"></a>
-            <figcaption>Schematics on the laboratory bench</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/audio-output-notes.jpg" aria-label="Open full-resolution image · Audio output sheet in the foreground"><img src="../assets/infrared-audio/photos/audio-output-notes.jpg" width="1152" height="2048" alt="Audio output sheet in the foreground" loading="lazy" decoding="async"></a>
-            <figcaption>Audio output sheet in the foreground</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/receiver-notes.jpg" aria-label="Open full-resolution image · Angled view of the receiver sheets"><img src="../assets/infrared-audio/photos/receiver-notes.jpg" width="1536" height="2048" alt="Angled view of the receiver sheets" loading="lazy" decoding="async"></a>
-            <figcaption>Angled view of the receiver sheets</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/whiteboard.jpg" aria-label="Open full-resolution image · Link architecture on the whiteboard"><img src="../assets/infrared-audio/photos/whiteboard.jpg" width="1560" height="1170" alt="Link architecture on the whiteboard" loading="lazy" decoding="async"></a>
-            <figcaption>Link architecture on the whiteboard</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/transistor-board.jpg" aria-label="Open full-resolution image · Transistor and LED board"><img src="../assets/infrared-audio/photos/transistor-board.jpg" width="1536" height="2048" alt="Transistor and LED board" loading="lazy" decoding="async"></a>
-            <figcaption>Transistor and LED board</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/tl081-board.jpg" aria-label="Open full-resolution image · TL081 receiver board"><img src="../assets/infrared-audio/photos/tl081-board.jpg" width="1536" height="2048" alt="TL081 receiver board" loading="lazy" decoding="async"></a>
-            <figcaption>TL081 receiver board</figcaption>
-          </figure>
-          <figure class="ir-gallery-photo">
-            <a href="../assets/infrared-audio/photos/optical-test.jpg" aria-label="Open full-resolution image · Transmitter and receiver boards during the test"><img src="../assets/infrared-audio/photos/optical-test.jpg" width="1536" height="2048" alt="Transmitter and receiver boards during the test" loading="lazy" decoding="async"></a>
-            <figcaption>Transmitter and receiver boards during the test</figcaption>
-          </figure>
-          <figure class="ir-gallery-technical">
-            <a href="../assets/infrared-audio/photos/oscilloscope.jpg" aria-label="Open full-resolution image · Oscilloscope · yellow command and pink pulses"><img src="../assets/infrared-audio/photos/oscilloscope.jpg" width="2048" height="1536" alt="Oscilloscope · yellow command and pink pulses" loading="lazy" decoding="async"></a>
-            <figcaption>Oscilloscope · yellow command and pink pulses</figcaption>
-          </figure>
-        </div>
-      </section>
-<section class="pe-followup" id="project-next" aria-labelledby="project-next-title">
- <p class="pe-kicker">Project status</p><h2 id="project-next-title">In progress: measure before integrating.</h2>
- <dl class="pe-followup-grid"><div><dt>Status</dt><dd>Ongoing team project; initial optical blocks under test.</dd></div><div><dt>Current advancement</dt><dd>First 10 kHz transmitter/receiver observations, analogue component studies and the start of a PSpice representation.</dd></div><div><dt>Next step</dt><dd>Record the actual schematic and component references, then compare received amplitude and shape across frequency, distance and orientation.</dd></div></dl><a class="pe-link" href="#ir-next-title">See the full integration roadmap <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 11 11 3M3 3h8v8"/></svg></a>
-</section>
-<section class="ir-roadmap" aria-labelledby="ir-next-title"><p class="eyebrow">Next steps / In progress</p><h2 id="ir-next-title">Build the next stage, one measurement at a time.</h2><p class="ir-roadmap-lead">The elementary optical link is the starting point. A stereo speaker system remains the goal; these steps still need to be completed and checked.</p><ol><li><span aria-hidden="true">01</span><p>Record actual schematics and component references.</p></li><li><span aria-hidden="true">02</span><p>Measure LED current, gain, offset and received response at 10 → 20 → 30 → 45 kHz.</p></li><li><span aria-hidden="true">03</span><p>Test distance, alignment and interruption of the optical path.</p></li><li><span aria-hidden="true">04</span><p>Choose audio bandwidth, deviation and two carriers using Carson’s rule.</p></li><li><span aria-hidden="true">05</span><p>Integrate VCO and PLL, recover one audio channel, then extend to stereo.</p></li><li><span aria-hidden="true">06</span><p>Validate speaker amplification, remote volume control and final range.</p></li></ol>
-        <details class="project-context ir-design-notes"><summary>Still to be dimensioned<span aria-hidden="true">+</span></summary><h3>Choose carriers around the audio bandwidth.</h3><p>45 kHz is a proposed frequency. To validate it, we need to select audio bandwidth and frequency deviation. Carson’s rule estimates the occupied bandwidth: B ≈ 2(Δf + f_audio,max). The two channels will need separated bands and suitable filters.</p><figure><img src="../assets/infrared-principle.svg" width="1600" height="900" loading="lazy" alt="Choose carriers around the audio bandwidth."><figcaption>The diagram below illustrates the principle. It is separate from photographs of the setup and experimental results.</figcaption></figure></details>
-      </section>
+      </div>
     </div>
     <nav class="project-nav" aria-labelledby="more-projects"><div class="wrap"><p class="eyebrow">Keep exploring</p><h2 id="more-projects">More projects</h2><div class="project-links">
       <a href="air-france-can.html"><span class="eyebrow">01 / Industry · 2026</span><strong>Air France Industries CAN test device</strong><span class="arrow" aria-hidden="true">→</span></a>
